@@ -30,7 +30,7 @@ to check your work.
 
 ## Gaps
 
-- **Scenario with no automated evidence:** 003-US5-AS1: yesterday's intake report shows the specified measures by type without member identifiers.
-- **Why it matters:** Without a daily, privacy-safe view, Operations cannot monitor routing, misroutes, deadline risk or page reconciliation.
-- **Unconfirmed capability:** Generating the prior-day report with all specified measures while excluding member identifiers.
-- **Who could confirm it:** The Operations/intake supervisor can confirm the measures and workflow; the Privacy Office can confirm the identifier exclusion.
+- Scenario with no automated evidence: 003-US5-AS1
+- Why it matters: Operations cannot monitor routing, misroutes, deadline risk, or page reconciliation from a privacy-safe daily view;
+- Unconfirmed capability: generating the prior-day by-type report with all specified measures while excluding member identifiers
+- Who could confirm it: Operations/intake supervisor for measures and workflow, and the Privacy Office for identifier exclusion.
