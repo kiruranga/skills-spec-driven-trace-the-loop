@@ -20,13 +20,13 @@ to check your work.
 
 | Link | What you found |
 | --- | --- |
-| Intent | |
-| Requirement | |
-| Scenario | |
-| Feature | |
-| Code | |
-| Evidence | |
-| Not proven by the evidence | |
+| Intent | The brief asks to "Time prior-authorization requests and appeals; flag expedited ones; alert at half the window." |
+| Requirement | The spec places 003-US4-AS3 under 003-FR-016, about half-window and after-hours alerts. The feature tags the scenario @003-FR-014, about starting the clock at receipt; this reference mismatch remains unresolved. |
+| Scenario | 003-US4-AS3: an expedited appeal arrives at 11:40 p.m. on Saturday; when classified, its clock starts then and the on-call queue is notified. |
+| Feature | features/document-triage.feature, "An expedited weekend appeal keeps its original clock", tagged @003-US4-AS3 @003-FR-014; its Then step checks the deadline clock start. The step definition also asserts expedited priority. |
+| Code | src/document-triage.js, triageDocument returns clockStartsAt from receivedAt and expedited priority for timed documents; it does not notify an on-call queue. |
+| Evidence | `npm run test:bdd -- --tags @003-US4-AS3` → `1 scenario (1 passed)`; `3 steps (3 passed)`. |
+| Not proven by the evidence | That the on-call queue is notified, as promised by the spec's THEN line. |
 
 ## Gaps
 
